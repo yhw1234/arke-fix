@@ -1,0 +1,6 @@
+/target
+*.pdb
+/dist
+/dist-fast
+# upstream CI workflows need a workflow-scope token to push; keep locally, exclude from repo
+/.github/workflows/
